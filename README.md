@@ -22,6 +22,6 @@ I work with data pipelines in Python, build tools for understanding and moderniz
 
 **GitHub stats**
 
-![Ermin's GitHub stats](https://github-stats-extended.vercel.app/api?username=erminlilaj&show_icons=true&theme=github_dark&hide_border=true)
+![Ermin's GitHub stats](https://github-stats-extended.vercel.app/api?username=erminlilaj&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true)
 
 ![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=erminlilaj&layout=compact&theme=github_dark&hide_border=true)
