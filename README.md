@@ -1,4 +1,5 @@
 ### Ermin Lilaj
+
 Software engineer working across data engineering, legacy-code tooling, and full-stack development.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ermin-lilaj-300057169/)
@@ -21,5 +22,6 @@ I work with data pipelines in Python, build tools for understanding and moderniz
 
 **GitHub stats**
 
-![Ermin's GitHub stats](https://github-readme-stats.vercel.app/api?username=erminlilaj&show_icons=true&theme=default&hide_title=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=erminlilaj&layout=compact&theme=default&hide_title=true)
+![Ermin's GitHub stats](https://github-readme-stats.vercel.app/api?username=erminlilaj&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=erminlilaj&layout=compact&theme=github_dark&hide_border=true)
